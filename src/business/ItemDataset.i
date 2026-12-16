@@ -1,11 +1,13 @@
 /*------------------------------------------------------------------------
   File        : ItemDataset.i
   Purpose     : Dataset definition for Item entity
-  Syntax      :
-  Description : Temp-table mirrors the sports2000 Item table
-  Author(s)   :
+  Syntax      : {business/ItemDataset.i}
+  Description : Temp-table ttItem mirrors the sports2000 Item table.
+                dsItem is passed between ItemWin.w and ItemEntity.
+  Author(s)   : Vladimir Pechnikov
   Created     : Wed Dec 16 2026
-  Notes       :
+  Notes       : ttItem has a BEFORE-TABLE (bttItem) so that changes
+                can be tracked and saved with UpdateData.
 ----------------------------------------------------------------------*/
 
 /* Define temp-table for Item */

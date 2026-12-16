@@ -1,11 +1,12 @@
 /*------------------------------------------------------------------------
   File        : EntityFactory
   Purpose     : Factory for creating singleton instances of business entities
-  Syntax      : 
+  Syntax      : EntityFactory:GetInstance():GetCustomerEntity()
+                EntityFactory:GetInstance():GetItemEntity()
   Description : Implements the Singleton pattern for business entity classes
-  Author(s)   : 
+  Author(s)   : Vladimir Pechnikov
   Created     : Tue Apr 15 12:01:20 CEST 2025
-  Notes       : 
+  Notes       : ResetInstances() deletes all cached entity instances.
 ----------------------------------------------------------------------*/
 
 USING Progress.Lang.*.

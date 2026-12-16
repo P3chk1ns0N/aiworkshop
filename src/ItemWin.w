@@ -4,9 +4,11 @@
 &ANALYZE-SUSPEND _UIB-CODE-BLOCK _CUSTOM _DEFINITIONS C-Win 
 /*------------------------------------------------------------------------
 
-  File: 
+  File: ItemWin.w
 
-  Description: 
+  Description: Item maintenance window. Get Item shows the price of
+               an item, Save validates and stores a new price.
+               All data access goes through business.ItemEntity.
 
   Input Parameters:
       <none>
@@ -14,9 +16,9 @@
   Output Parameters:
       <none>
 
-  Author: 
+  Author: Vladimir Pechnikov
 
-  Created: 
+  Created: Tue Oct 14 2025
 
 ------------------------------------------------------------------------*/
 /*          This .W file was created with the Progress AppBuilder.      */

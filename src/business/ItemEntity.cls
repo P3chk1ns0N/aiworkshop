@@ -1,12 +1,15 @@
 /*------------------------------------------------------------------------
   File        : ItemEntity
   Purpose     : Business Entity for Item data access
-  Syntax      :
+  Syntax      : VAR ItemEntity oItemEntity =
+                    EntityFactory:GetInstance():GetItemEntity().
   Description : Replaces the direct database access that used to live
                 in ItemWin.w
-  Author(s)   :
+  Author(s)   : Vladimir Pechnikov
   Created     : Wed Dec 16 2026
-  Notes       :
+  Notes       : Get the instance through business.EntityFactory instead
+                of NEW. Validation rules: price not 0, and
+                OnHand * Price not larger than 6000.
 ----------------------------------------------------------------------*/
 
 USING Progress.Lang.*.
